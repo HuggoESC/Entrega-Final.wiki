@@ -32,28 +32,57 @@ This project recreates the **first level** of *Super Mario Bros (NES)* with mode
 
 ![Team Photo](https://link_to_team_photo.jpg)
 
-- **Abel Nuñez** – Programmer, Game Logic
-- **Alejandro Rodriguez** – Sound & Music Integration
-- **Hugo Escobar** – Enemy AI & Debug Tools
+- **Abel Nuñez** – Enemy AI & Debug Tools
+- **Alejandro Rodriguez** – Programmer, Game Logic
+- **Hugo Escobar** – Sound & Music Integration
 
 > We are students at Universitat Politècnica de Catalunya (UPC), currently studying Game Design and Programming.
 
 # Individual Contributions
 
-## Abel Nuñez
-- Implemented player movement, animations and jumping logic
-- Designed collision system
-- Developed death/restart state transitions
+This page lists each team member's main tasks and estimated time spent on development.
 
-## Alejandro Rodriguez
-- Integrated music and sound effects
-- Controlled sync between events and audio
-- Helped with level ending flow
+---
 
-## Hugo Escobar
-- Coded Goomba & Koopa enemy behaviors
-- Built debug visualization tools (colliders, zones)
-- Assisted with state transitions and event timing
+## 🧑‍💻 Alejandro
+
+- Camera tracking implementation so the camera follows Mario.
+- Added logic to prevent the player from going backwards in the level.
+- Fixed movement and collision physics.
+- Implemented the mushroom power-up.
+- Added enemy collision logic.
+- Generated blocks and hitboxes from an image.
+
+
+---
+
+## 🎨 Abel
+
+- Created basic and advanced animations (based on acceleration).
+- Set up all hitboxes (except invisible block).
+- Developed the base logic for Goomba enemies.
+- Completed Goomba behaviors.
+- Developed full Koopa behaviors.
+- Implemented acceleration, deceleration and progressive jumping.
+- Added all enemies to their correct positions.
+- Developed basic collision system.
+
+
+---
+
+## 🧠 Hugo
+
+- Developed core movement logic.
+- First version of the user interface.
+- Integrated all sound effects and music.
+- Implemented the flagpole state.
+- Added game over logic and life system.
+- Implemented level completed state and restart logic.
+- Fixed jump variable issue.
+- First integration of multiple Goombas.
+- Final UI polish and improvements.
+
+
 
 # Gameplay Video
 
